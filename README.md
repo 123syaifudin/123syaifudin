@@ -10,13 +10,13 @@
   <a href="https://github.com/username">
     <img src="https://img.shields.io/github/followers/username?label=Follow&style=social" alt="GitHub" />
   </a>
-  <a href="mailto:emailkamu@gmail.com">
+  <a href="mailto:ahmadsyaifudin885@gmai.com">
     <img src="https://img.shields.io/badge/email-emailkamu@gmail.com-red" />
   </a>
-  <a href="https://www.linkedin.com/in/username">
+  <a href="https://www.linkedin.com/in/misterx">
     <img src="https://img.shields.io/badge/LinkedIn-username-blue?logo=linkedin" />
   </a>
-  <a href="https://your-portfolio.com">
+  <a href="https://misterx.com">
     <img src="https://img.shields.io/badge/Portfolio-Visit-green?logo=firefox" />
   </a>
 </p>
