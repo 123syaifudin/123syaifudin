@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/github/followers/username?label=Follow&style=social" alt="GitHub" />
   </a>
   <a href="mailto:ahmadsyaifudin885@gmai.com">
-    <img src="https://img.shields.io/badge/email-emailkamu@gmail.com-red" />
+    <img src="https://img.shields.io/badge/email-ahmadsyaifudin885@gmai.com.com-red" />
   </a>
   <a href="https://www.linkedin.com/in/misterx">
     <img src="https://img.shields.io/badge/LinkedIn-username-blue?logo=linkedin" />
